@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew help:*)",
+      "Bash(unzip:*)",
+      "Bash(xargs cat:*)",
+      "WebSearch"
+    ]
+  }
+}

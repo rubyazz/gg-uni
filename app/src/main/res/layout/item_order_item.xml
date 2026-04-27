@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvOrderItemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Манты"
+        android:textSize="14sp"
+        android:textColor="@color/black" />
+
+    <ImageButton
+        android:id="@+id/btnMinus"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@android:drawable/ic_menu_revert"
+        android:scaleType="centerInside"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Уменьшить" />
+
+    <TextView
+        android:id="@+id/tvQuantity"
+        android:layout_width="32dp"
+        android:layout_height="wrap_content"
+        android:text="2"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/black" />
+
+    <ImageButton
+        android:id="@+id/btnPlus"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@android:drawable/ic_menu_add"
+        android:scaleType="centerInside"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Увеличить" />
+
+    <TextView
+        android:id="@+id/tvSubtotal"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:text="5,600 ₸"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:textColor="@color/black"
+        android:layout_marginStart="8dp" />
+
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:scaleType="centerInside"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_marginStart="4dp"
+        android:contentDescription="Удалить" />
+
+</LinearLayout>
